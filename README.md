@@ -31,11 +31,11 @@ O painel permite filtrar por **período**, **turno** e **linha de produção**, 
 
 <div align="center">
 
-![KPIs e Filtros](assets/demo-kpi.png)
+![Filtros e KPIs](assets/demo.png)
 *Filtros laterais e cards de indicadores*
 
-![Gráficos](assets/demo-graficos.png)
-*Gráficos de produção e paradas*
+![Gráficos e tabela](assets/demo-graficos.png)
+*Gráficos de produção, paradas e registros detalhados*
 
 </div>
 

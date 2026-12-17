@@ -402,7 +402,7 @@ fig_linha.update_xaxes(
     tickformat="%d/%m",
     dtick="M1" if (date_range[1] - date_range[0]).days > 90 else None,
 )
-st.plotly_chart(fig_linha, use_container_width=True)
+st.plotly_chart(fig_linha, width="stretch")
 
 # ── Grafico 2: Paradas por motivo ───────────────────────────────────────
 st.markdown("### Paradas por Motivo")
@@ -441,7 +441,7 @@ fig_bar.update_layout(
 )
 fig_bar.update_xaxes(gridcolor=BORDER_SUBTLE)
 fig_bar.update_yaxes(gridcolor="rgba(0,0,0,0)")
-st.plotly_chart(fig_bar, use_container_width=True)
+st.plotly_chart(fig_bar, width="stretch")
 
 # ── Tabela de dados ─────────────────────────────────────────────────────
 st.markdown("### Registros Detalhados")
@@ -462,7 +462,7 @@ df_tab["Motivo"] = df_tab["Motivo"].fillna("-")
 
 st.dataframe(
     df_tab,
-    use_container_width=True,
+    width="stretch",
     height=380,
     hide_index=True,
 )
