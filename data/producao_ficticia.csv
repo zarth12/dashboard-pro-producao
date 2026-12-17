@@ -1,0 +1,280 @@
+data,turno,linha_producao,quantidade_produzida,quantidade_paradas,motivo_parada,duracao_parada_min
+2026-01-01,manhã,Linha 1,1250,2,manutenção,35
+2026-01-01,manhã,Linha 2,1180,3,falta de insumo,48
+2026-01-01,manhã,Linha 3,980,1,troca de ferramenta,15
+2026-01-01,tarde,Linha 1,1320,0,,0
+2026-01-01,tarde,Linha 2,1150,2,ajuste de máquina,28
+2026-01-01,tarde,Linha 3,1050,1,falta de insumo,22
+2026-01-01,noite,Linha 1,980,3,manutenção,52
+2026-01-01,noite,Linha 2,1020,1,troca de ferramenta,18
+2026-01-01,noite,Linha 3,870,2,ajuste de máquina,31
+2026-01-02,manhã,Linha 1,1280,1,falta de insumo,20
+2026-01-02,manhã,Linha 2,1210,2,manutenção,40
+2026-01-02,manhã,Linha 3,1100,0,,0
+2026-01-02,tarde,Linha 1,1350,1,troca de ferramenta,12
+2026-01-02,tarde,Linha 2,1190,3,falta de insumo,55
+2026-01-02,tarde,Linha 3,1080,2,ajuste de máquina,25
+2026-01-02,noite,Linha 1,1020,2,manutenção,45
+2026-01-02,noite,Linha 2,990,1,troca de ferramenta,16
+2026-01-02,noite,Linha 3,910,0,,0
+2026-01-03,manhã,Linha 1,1300,0,,0
+2026-01-03,manhã,Linha 2,1240,1,falta de insumo,24
+2026-01-03,manhã,Linha 3,1150,2,ajuste de máquina,33
+2026-01-03,tarde,Linha 1,1380,1,manutenção,28
+2026-01-03,tarde,Linha 2,1200,2,troca de ferramenta,20
+2026-01-03,tarde,Linha 3,1120,0,,0
+2026-01-03,noite,Linha 1,1050,3,falta de insumo,60
+2026-01-03,noite,Linha 2,1000,1,manutenção,38
+2026-01-03,noite,Linha 3,890,2,ajuste de máquina,30
+2026-01-04,manhã,Linha 1,1270,2,troca de ferramenta,22
+2026-01-04,manhã,Linha 2,1220,0,,0
+2026-01-04,manhã,Linha 3,1080,1,falta de insumo,28
+2026-01-04,tarde,Linha 1,1340,1,ajuste de máquina,25
+2026-01-04,tarde,Linha 2,1170,3,manutenção,48
+2026-01-04,tarde,Linha 3,1060,2,troca de ferramenta,18
+2026-01-04,noite,Linha 1,1000,0,,0
+2026-01-04,noite,Linha 2,980,1,falta de insumo,35
+2026-01-04,noite,Linha 3,850,2,ajuste de máquina,32
+2026-01-05,manhã,Linha 1,1290,1,manutenção,30
+2026-01-05,manhã,Linha 2,1230,2,troca de ferramenta,16
+2026-01-05,manhã,Linha 3,1140,0,,0
+2026-01-05,tarde,Linha 1,1360,2,falta de insumo,42
+2026-01-05,tarde,Linha 2,1210,1,ajuste de máquina,27
+2026-01-05,tarde,Linha 3,1130,3,manutenção,55
+2026-01-05,noite,Linha 1,1040,1,troca de ferramenta,14
+2026-01-05,noite,Linha 2,1010,0,,0
+2026-01-05,noite,Linha 3,880,2,falta de insumo,38
+2026-01-06,manhã,Linha 1,1310,0,,0
+2026-01-06,manhã,Linha 2,1250,1,ajuste de máquina,22
+2026-01-06,manhã,Linha 3,1160,2,manutenção,44
+2026-01-06,tarde,Linha 1,1370,1,troca de ferramenta,20
+2026-01-06,tarde,Linha 2,1180,2,falta de insumo,50
+2026-01-06,tarde,Linha 3,1110,0,,0
+2026-01-06,noite,Linha 1,1030,3,ajuste de máquina,48
+2026-01-06,noite,Linha 2,990,1,manutenção,32
+2026-01-06,noite,Linha 3,860,2,troca de ferramenta,25
+2026-01-07,manhã,Linha 1,1260,1,falta de insumo,26
+2026-01-07,manhã,Linha 2,1200,2,ajuste de máquina,34
+2026-01-07,manhã,Linha 3,1090,0,,0
+2026-01-07,tarde,Linha 1,1330,2,manutenção,42
+2026-01-07,tarde,Linha 2,1160,1,troca de ferramenta,18
+2026-01-07,tarde,Linha 3,1070,3,falta de insumo,58
+2026-01-07,noite,Linha 1,990,0,,0
+2026-01-07,noite,Linha 2,970,1,ajuste de máquina,29
+2026-01-07,noite,Linha 3,840,2,manutenção,36
+2026-01-08,manhã,Linha 1,1320,2,troca de ferramenta,24
+2026-01-08,manhã,Linha 2,1270,0,,0
+2026-01-08,manhã,Linha 3,1170,1,falta de insumo,20
+2026-01-08,tarde,Linha 1,1390,1,ajuste de máquina,26
+2026-01-08,tarde,Linha 2,1220,2,manutenção,40
+2026-01-08,tarde,Linha 3,1140,0,,0
+2026-01-08,noite,Linha 1,1060,2,troca de ferramenta,15
+2026-01-08,noite,Linha 2,1030,1,falta de insumo,33
+2026-01-08,noite,Linha 3,900,3,ajuste de máquina,50
+2026-01-09,manhã,Linha 1,1280,0,,0
+2026-01-09,manhã,Linha 2,1240,1,manutenção,28
+2026-01-09,manhã,Linha 3,1150,2,troca de ferramenta,17
+2026-01-09,tarde,Linha 1,1350,1,falta de insumo,35
+2026-01-09,tarde,Linha 2,1190,0,,0
+2026-01-09,tarde,Linha 3,1120,2,ajuste de máquina,31
+2026-01-09,noite,Linha 1,1020,3,manutenção,52
+2026-01-09,noite,Linha 2,1000,1,troca de ferramenta,19
+2026-01-09,noite,Linha 3,870,0,,0
+2026-01-10,manhã,Linha 1,1300,1,ajuste de máquina,22
+2026-01-10,manhã,Linha 2,1230,2,falta de insumo,46
+2026-01-10,manhã,Linha 3,1130,1,manutenção,38
+2026-01-10,tarde,Linha 1,1380,0,,0
+2026-01-10,tarde,Linha 2,1210,1,troca de ferramenta,14
+2026-01-10,tarde,Linha 3,1100,2,ajuste de máquina,27
+2026-01-10,noite,Linha 1,1050,2,falta de insumo,42
+2026-01-10,noite,Linha 2,1020,0,,0
+2026-01-10,noite,Linha 3,890,1,manutenÇÃO,35
+2026-01-11,manhã,Linha 1,1270,2,troca de ferramenta,25
+2026-01-11,manhã,Linha 2,1220,1,falta de insumo,38
+2026-01-11,manhã,Linha 3,1120,0,,0
+2026-01-11,tarde,Linha 1,1340,1,ajuste de máquina,29
+2026-01-11,tarde,Linha 2,1180,3,manutenção,50
+2026-01-11,tarde,Linha 3,1110,2,troca de ferramenta,16
+2026-01-11,noite,Linha 1,1010,0,,0
+2026-01-11,noite,Linha 2,990,2,falta de insumo,44
+2026-01-11,noite,Linha 3,860,1,ajuste de máquina,33
+2026-01-12,manhã,Linha 1,1290,1,manutenção,27
+2026-01-12,manhã,Linha 2,1250,0,,0
+2026-01-12,manhã,Linha 3,1160,2,troca de ferramenta,21
+2026-01-12,tarde,Linha 1,1360,2,falta de insumo,40
+2026-01-12,tarde,Linha 2,1200,1,ajuste de máquina,30
+2026-01-12,tarde,Linha 3,1130,0,,0
+2026-01-12,noite,Linha 1,1040,1,manutenção,42
+2026-01-12,noite,Linha 2,1010,2,troca de ferramenta,18
+2026-01-12,noite,Linha 3,880,3,falta de insumo,55
+2026-01-13,manhã,Linha 1,1310,0,,0
+2026-01-13,manhã,Linha 2,1260,1,ajuste de máquina,24
+2026-01-13,manhã,Linha 3,1170,2,manutenção,45
+2026-01-13,tarde,Linha 1,1370,1,troca de ferramenta,20
+2026-01-13,tarde,Linha 2,1190,0,,0
+2026-01-13,tarde,Linha 3,1120,1,falta de insumo,36
+2026-01-13,noite,Linha 1,1030,2,ajuste de máquina,48
+2026-01-13,noite,Linha 2,1000,1,manutenção,32
+2026-01-13,noite,Linha 3,870,0,,0
+2026-01-14,manhã,Linha 1,1280,2,falta de insumo,38
+2026-01-14,manhã,Linha 2,1230,1,troca de ferramenta,22
+2026-01-14,manhã,Linha 3,1140,0,,0
+2026-01-14,tarde,Linha 1,1350,1,manutenção,28
+2026-01-14,tarde,Linha 2,1210,2,ajuste de máquina,33
+2026-01-14,tarde,Linha 3,1110,3,falta de insumo,52
+2026-01-14,noite,Linha 1,1020,0,,0
+2026-01-14,noite,Linha 2,990,1,troca de ferramenta,15
+2026-01-14,noite,Linha 3,850,2,manutenção,40
+2026-01-15,manhã,Linha 1,1300,1,ajuste de máquina,26
+2026-01-15,manhã,Linha 2,1240,2,falta de insumo,42
+2026-01-15,manhã,Linha 3,1150,0,,0
+2026-01-15,tarde,Linha 1,1380,0,,0
+2026-01-15,tarde,Linha 2,1200,1,manutenção,35
+2026-01-15,tarde,Linha 3,1130,2,troca de ferramenta,19
+2026-01-15,noite,Linha 1,1050,3,ajuste de máquina,48
+2026-01-15,noite,Linha 2,1010,1,falta de insumo,30
+2026-01-15,noite,Linha 3,880,2,manutenção,38
+2026-01-16,manhã,Linha 1,1270,0,,0
+2026-01-16,manhã,Linha 2,1220,1,troca de ferramenta,20
+2026-01-16,manhã,Linha 3,1110,2,ajuste de máquina,35
+2026-01-16,tarde,Linha 1,1340,2,manutenção,44
+2026-01-16,tarde,Linha 2,1180,0,,0
+2026-01-16,tarde,Linha 3,1100,1,falta de insumo,28
+2026-01-16,noite,Linha 1,1000,1,troca de ferramenta,18
+2026-01-16,noite,Linha 2,980,2,ajuste de máquina,42
+2026-01-16,noite,Linha 3,850,0,,0
+2026-01-17,manhã,Linha 1,1290,2,manutenção,32
+2026-01-17,manhã,Linha 2,1250,1,falta de insumo,40
+2026-01-17,manhã,Linha 3,1160,0,,0
+2026-01-17,tarde,Linha 1,1360,1,ajuste de máquina,27
+2026-01-17,tarde,Linha 2,1200,2,troca de ferramenta,16
+2026-01-17,tarde,Linha 3,1140,3,manutenção,50
+2026-01-17,noite,Linha 1,1040,0,,0
+2026-01-17,noite,Linha 2,1010,1,falta de insumo,34
+2026-01-17,noite,Linha 3,890,2,ajuste de máquina,30
+2026-01-18,manhã,Linha 1,1310,1,troca de ferramenta,24
+2026-01-18,manhã,Linha 2,1260,0,,0
+2026-01-18,manhã,Linha 3,1170,1,manutenção,36
+2026-01-18,tarde,Linha 1,1370,2,falta de insumo,45
+2026-01-18,tarde,Linha 2,1190,1,ajuste de máquina,29
+2026-01-18,tarde,Linha 3,1130,0,,0
+2026-01-18,noite,Linha 1,1030,3,troca de ferramenta,20
+2026-01-18,noite,Linha 2,1000,2,manutenção,42
+2026-01-18,noite,Linha 3,870,1,falta de insumo,37
+2026-01-19,manhã,Linha 1,1280,0,,0
+2026-01-19,manhã,Linha 2,1230,2,ajuste de máquina,33
+2026-01-19,manhã,Linha 3,1140,1,troca de ferramenta,17
+2026-01-19,tarde,Linha 1,1350,1,manutenção,31
+2026-01-19,tarde,Linha 2,1210,0,,0
+2026-01-19,tarde,Linha 3,1120,2,falta de insumo,48
+2026-01-19,noite,Linha 1,1020,2,ajuste de máquina,46
+2026-01-19,noite,Linha 2,990,1,troca de ferramenta,21
+2026-01-19,noite,Linha 3,860,0,,0
+2026-01-20,manhã,Linha 1,1300,1,falta de insumo,35
+2026-01-20,manhã,Linha 2,1240,2,manutenção,44
+2026-01-20,manhã,Linha 3,1150,0,,0
+2026-01-20,tarde,Linha 1,1380,1,troca de ferramenta,18
+2026-01-20,tarde,Linha 2,1200,1,ajuste de máquina,32
+2026-01-20,tarde,Linha 3,1130,2,falta de insumo,52
+2026-01-20,noite,Linha 1,1050,0,,0
+2026-01-20,noite,Linha 2,1020,2,manutenÇÃO,40
+2026-01-20,noite,Linha 3,890,1,troca de ferramenta,25
+2026-01-21,manhã,Linha 1,1270,2,ajuste de máquina,36
+2026-01-21,manhã,Linha 2,1220,0,,0
+2026-01-21,manhã,Linha 3,1110,1,falta de insumo,30
+2026-01-21,tarde,Linha 1,1340,1,manutenção,38
+2026-01-21,tarde,Linha 2,1180,2,troca de ferramenta,15
+2026-01-21,tarde,Linha 3,1100,0,,0
+2026-01-21,noite,Linha 1,1000,3,ajuste de máquina,55
+2026-01-21,noite,Linha 2,980,1,falta de insumo,42
+2026-01-21,noite,Linha 3,850,2,manutenção,35
+2026-01-22,manhã,Linha 1,1290,1,troca de ferramenta,22
+2026-01-22,manhã,Linha 2,1250,0,,0
+2026-01-22,manhã,Linha 3,1160,2,ajuste de máquina,28
+2026-01-22,tarde,Linha 1,1360,2,falta de insumo,40
+2026-01-22,tarde,Linha 2,1200,1,manutenÇÃO,33
+2026-01-22,tarde,Linha 3,1140,0,,0
+2026-01-22,noite,Linha 1,1040,1,troca de ferramenta,19
+2026-01-22,noite,Linha 2,1010,2,falta de insumo,46
+2026-01-22,noite,Linha 3,880,0,,0
+2026-01-23,manhã,Linha 1,1310,0,,0
+2026-01-23,manhã,Linha 2,1260,1,ajuste de máquina,25
+2026-01-23,manhã,Linha 3,1170,2,manutenÇÃO,42
+2026-01-23,tarde,Linha 1,1370,1,troca de ferramenta,17
+2026-01-23,tarde,Linha 2,1190,0,,0
+2026-01-23,tarde,Linha 3,1130,1,falta de insumo,34
+2026-01-23,noite,Linha 1,1030,2,ajuste de máquina,48
+2026-01-23,noite,Linha 2,1000,1,manutenÇÃO,30
+2026-01-23,noite,Linha 3,870,0,,0
+2026-01-24,manhã,Linha 1,1280,2,falta de insumo,38
+2026-01-24,manhã,Linha 2,1230,1,troca de ferramenta,20
+2026-01-24,manhã,Linha 3,1140,0,,0
+2026-01-24,tarde,Linha 1,1350,1,manutenÇÃO,28
+2026-01-24,tarde,Linha 2,1210,2,ajuste de máquina,32
+2026-01-24,tarde,Linha 3,1110,3,falta de insumo,50
+2026-01-24,noite,Linha 1,1020,0,,0
+2026-01-24,noite,Linha 2,990,1,troca de ferramenta,18
+2026-01-24,noite,Linha 3,850,2,manutenÇÃO,36
+2026-01-25,manhã,Linha 1,1300,1,ajuste de máquina,26
+2026-01-25,manhã,Linha 2,1240,2,falta de insumo,44
+2026-01-25,manhã,Linha 3,1150,0,,0
+2026-01-25,tarde,Linha 1,1380,0,,0
+2026-01-25,tarde,Linha 2,1200,1,manutenÇÃO,35
+2026-01-25,tarde,Linha 3,1130,2,troca de ferramenta,16
+2026-01-25,noite,Linha 1,1050,3,ajuste de máquina,50
+2026-01-25,noite,Linha 2,1010,1,falta de insumo,29
+2026-01-25,noite,Linha 3,880,2,manutenÇÃO,40
+2026-01-26,manhã,Linha 1,1270,0,,0
+2026-01-26,manhã,Linha 2,1220,1,troca de ferramenta,21
+2026-01-26,manhã,Linha 3,1110,2,ajuste de máquina,33
+2026-01-26,tarde,Linha 1,1340,2,manutenÇÃO,42
+2026-01-26,tarde,Linha 2,1180,0,,0
+2026-01-26,tarde,Linha 3,1100,1,falta de insumo,36
+2026-01-26,noite,Linha 1,1000,1,troca de ferramenta,15
+2026-01-26,noite,Linha 2,980,2,ajuste de máquina,48
+2026-01-26,noite,Linha 3,850,0,,0
+2026-01-27,manhã,Linha 1,1290,2,manutenÇÃO,34
+2026-01-27,manhã,Linha 2,1250,1,falta de insumo,39
+2026-01-27,manhã,Linha 3,1160,0,,0
+2026-01-27,tarde,Linha 1,1360,1,ajuste de máquina,27
+2026-01-27,tarde,Linha 2,1200,2,troca de ferramenta,18
+2026-01-27,tarde,Linha 3,1140,0,,0
+2026-01-27,noite,Linha 1,1040,3,manutenÇÃO,46
+2026-01-27,noite,Linha 2,1010,1,falta de insumo,32
+2026-01-27,noite,Linha 3,890,2,ajuste de máquina,38
+2026-01-28,manhã,Linha 1,1310,0,,0
+2026-01-28,manhã,Linha 2,1260,1,troca de ferramenta,19
+2026-01-28,manhã,Linha 3,1170,2,manutenÇÃO,45
+2026-01-28,tarde,Linha 1,1370,1,falta de insumo,30
+2026-01-28,tarde,Linha 2,1190,0,,0
+2026-01-28,tarde,Linha 3,1130,2,ajuste de máquina,31
+2026-01-28,noite,Linha 1,1030,1,manutenÇÃO,38
+2026-01-28,noite,Linha 2,1000,2,troca de ferramenta,22
+2026-01-28,noite,Linha 3,870,0,,0
+2026-01-29,manhã,Linha 1,1280,2,falta de insumo,37
+2026-01-29,manhã,Linha 2,1230,1,ajuste de máquina,33
+2026-01-29,manhã,Linha 3,1140,0,,0
+2026-01-29,tarde,Linha 1,1350,1,manutenÇÃO,29
+2026-01-29,tarde,Linha 2,1210,2,troca de ferramenta,21
+2026-01-29,tarde,Linha 3,1120,0,,0
+2026-01-29,noite,Linha 1,1020,3,falta de insumo,55
+2026-01-29,noite,Linha 2,990,1,ajuste de máquina,35
+2026-01-29,noite,Linha 3,860,2,manutenÇÃO,42
+2026-01-30,manhã,Linha 1,1300,0,,0
+2026-01-30,manhã,Linha 2,1240,2,troca de ferramenta,24
+2026-01-30,manhã,Linha 3,1150,1,falta de insumo,32
+2026-01-30,tarde,Linha 1,1380,1,ajuste de máquina,26
+2026-01-30,tarde,Linha 2,1200,0,,0
+2026-01-30,tarde,Linha 3,1130,2,manutenÇÃO,44
+2026-01-30,noite,Linha 1,1050,1,troca de ferramenta,18
+2026-01-30,noite,Linha 2,1020,0,,0
+2026-01-30,noite,Linha 3,890,3,falta de insumo,52
+2026-01-31,manhã,Linha 1,1270,1,ajuste de máquina,28
+2026-01-31,manhã,Linha 2,1220,2,manutenÇÃO,40
+2026-01-31,manhã,Linha 3,1110,0,,0
+2026-01-31,tarde,Linha 1,1340,0,,0
+2026-01-31,tarde,Linha 2,1180,1,troca de ferramenta,16
+2026-01-31,tarde,Linha 3,1100,2,falta de insumo,45
+2026-01-31,noite,Linha 1,1000,3,ajuste de máquina,50
+2026-01-31,noite,Linha 2,980,1,manutenÇÃO,33
+2026-01-31,noite,Linha 3,850,0,,0

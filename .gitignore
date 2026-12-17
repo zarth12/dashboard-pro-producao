@@ -1,0 +1,96 @@
+# =============================================================================
+# .gitignore — Dashboard-Pro-Producao
+# Projetos Python + VS Code
+# =============================================================================
+
+# --- Arquivos de ambiente e segredos (NUNCA commitar chaves de API / senhas) ---
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+env/
+.venv
+
+# --- Python / bytecode e cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Ambientes virtuais e IDE ---
+.pyenv
+.python-version
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+.cache
+
+# --- Formatacao e linting ---
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*.ipynb
+
+# --- VS Code ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# --- Sistemas operacionais ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Banco de dados local / arquivos gerados ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Streamlit / cache de execução ---
+.streamlit/
+
+# --- Dados sensíveis / reais da empresa (exemplo: não versionar) ---
+# data/*_real.csv
+# data/backup/
+
+# --- Pytest e testes ---
+.coverage
+.pytest_cache/
+
+# =============================================================================
+# Fim do .gitignore
+# =============================================================================
